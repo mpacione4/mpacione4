@@ -1,3 +1,6 @@
+![GitHub Banner](./GitHub%20Banner.png)
+
+
 Hello,
 my name is Matthew Pacione. I'm currently a second-year student at the University of Illinois Chicago, pursuing a B.S. in computer science. I started coding when I was 10 with code blocks, learning basic concepts like for-loops and if statements. After taking computer science classes throughout high school, I continued developing my skills at UIC through projects involving C, C++, data structures, pointers, and algorithms. I enjoy building programs and plan to learn Python while working on more personal projects. I am currently seeking a Summer 2027 internship and hope to become a software developer. Feel free to explore my projects to learn more about my work or contact me at mpacione627@gmail.com.
 
